@@ -1,0 +1,17 @@
+pandas
+numpy
+nltk
+gensim
+scikit-learn
+vaderSentiment
+plotly
+matplotlib
+seaborn
+xgboost
+lightgbm
+catboost
+tensorflow
+torch
+transformers
+datasets
+selenium
